@@ -112,7 +112,8 @@ export 'src/store/artifact_store.dart';
 export 'src/store/cache_diagnostics.dart';
 export 'src/store/cache_projects.dart';
 export 'src/store/core_cache_diagnostics.dart';
-export 'src/store/materialization.dart';
+export 'src/store/materialization.dart'
+    if (dart.library.js_interop) 'src/store/materialization_stub.dart';
 // The open store identity (ADR-0055/0056): the TYPE lives in oka_core;
 // per-store key constants live in their store packages.
 export 'src/store/storage_inventory.dart';
